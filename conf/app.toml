@@ -1,0 +1,36 @@
+[testapp]
+    ak = "testak"
+    sk = "9123498765abe3429123498765abe342"
+[testapp2]
+    ak = "testak2"
+    sk = "9123498765abe3429123498765abe343"
+# kafka 配置
+# 证书
+[kafka.certificate]
+    client_pem = "./kafka/client.pem"
+    client_key = "./kafka/client.key"
+    ca_pem = "./kafka/ca.pem"
+
+# kafka topic 配置
+[kafka.topics]
+    [kafka.topics.receiver]
+    # t: 主题名称、g: Group名称、B: broker 地址
+    # g: Group 名称
+    T = "test_topic"
+    G = "test_group"
+    B = ["127.0.0.1:9092"]
+
+[log]
+    level = "debug"
+    filename = "log/app.log"
+    maxSize = 100  # MB
+    maxBackups = 7
+    maxAge = 30    # 天
+    compress = true
+    stdout = true # 生产环境通常关闭控制台输出
+[server]
+    host = "0.0.0.0"
+    port = "8080"
+    readTimeout = 50000 # ms
+    writeTimeout = 50000
+    idleTimeout = 120000

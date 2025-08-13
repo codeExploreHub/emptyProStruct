@@ -1,0 +1,21 @@
+[testapp]
+    ak = "testak"
+    sk = "9123498765abe3429123498765abe342"
+[testapp2]
+    ak = "testak2"
+    sk = "9123498765abe3429123498765abe343"
+# kafka 配置
+# 证书
+[kafka.certificate]
+    client_pem = "./kafka/client.pem"
+    client_key = "./kafka/client.key"
+    ca_pem = "./kafka/ca.pem"
+
+# kafka topic 配置
+[kafka.topics]
+    [kafka.topics.receiver]
+    # t: 主题名称、g: Group名称、B: broker 地址
+    # g: Group 名称
+    T = "test_topic"
+    G = "test_group"
+    B = ["127.0.0.1:9092"]

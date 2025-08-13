@@ -1,0 +1,7 @@
+level: "info"
+filename: "app.log"
+maxSize: 100
+maxBackups: 7
+maxAge: 30
+compress: true
+stdout: true

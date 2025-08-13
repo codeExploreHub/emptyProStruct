@@ -1,0 +1,6 @@
+{"level":"info","ts":"2025-08-13T15:53:37.943+0800","caller":"log/main.go:30","msg":"用户登录成功","username":"john","user_id":123}
+{"level":"error","ts":"2025-08-13T15:53:37.944+0800","caller":"log/main.go:36","msg":"操作失败","func":"doSomething","error":"xxxxxxx"}
+{"level":"info","ts":"2025-08-13T15:55:07.199+0800","caller":"log/main.go:30","msg":"用户登录成功","username":"john","user_id":123}
+{"level":"error","ts":"2025-08-13T15:55:07.200+0800","caller":"log/main.go:36","msg":"操作失败","func":"doSomething","error":"xxxxxxx"}
+{"level":"info","ts":"2025-08-13T15:57:38.900+0800","caller":"log/main.go:30","msg":"用户登录成功","username":"john","user_id":123}
+{"level":"error","ts":"2025-08-13T15:57:38.901+0800","caller":"log/main.go:36","msg":"操作失败","func":"doSomething","error":"xxxxxxx"}
